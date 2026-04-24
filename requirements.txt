@@ -1,0 +1,7 @@
+streamlit
+Pillow
+pix2tex
+latex2mathml
+python-docx
+lxml
+matplotlib
